@@ -23,7 +23,7 @@ Install scripts: `deployment/scripts/install-linux.sh` (systemd) and `deployment
 
 ## Further reading
 
-- [Deployment documentation](https://github.com/Karthik-beta/Aria/blob/master/docs/05-deployment/README.md): full production guide, Railway, monitoring, recovery
-- [Local deployment and Aria ERP Setup](https://github.com/Karthik-beta/Aria/blob/master/deployment/local/README.md)
-- [Code signing](https://github.com/Karthik-beta/Aria/blob/master/CODE_SIGNING.md) for the Windows installer
-- [Security policy](https://github.com/Karthik-beta/Aria/blob/master/SECURITY.md)
+- [Deployment documentation](https://github.com/Karthik-beta/Aria/blob/main/docs/05-deployment/README.md): full production guide, Railway, monitoring, recovery
+- [Local deployment and Aria ERP Setup](https://github.com/Karthik-beta/Aria/blob/main/deployment/local/README.md)
+- [Code signing](https://github.com/Karthik-beta/Aria/blob/main/CODE_SIGNING.md) for the Windows installer
+- [Security policy](https://github.com/Karthik-beta/Aria/blob/main/SECURITY.md)

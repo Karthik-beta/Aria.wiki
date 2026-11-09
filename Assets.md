@@ -20,5 +20,5 @@ Fixed-asset management: the asset register, depreciation, value adjustments, mai
 ## Further reading
 
 - [Feature coverage](Asset-Management-Coverage): what is implemented and what is still planned
-- [Asset management client guide](https://github.com/Karthik-beta/Aria/blob/master/docs/asset-management-client-guide.md)
-- [Depreciation production runbook](https://github.com/Karthik-beta/Aria/blob/master/docs/05-deployment/depreciation-production-runbook.md)
+- [Asset management client guide](https://github.com/Karthik-beta/Aria/blob/main/docs/asset-management-client-guide.md)
+- [Depreciation production runbook](https://github.com/Karthik-beta/Aria/blob/main/docs/05-deployment/depreciation-production-runbook.md)

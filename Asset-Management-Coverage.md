@@ -1,6 +1,6 @@
 # Asset Management: Feature Coverage
 
-What the Asset Management module implements today and what is still planned. This page reflects the code on `master` as of **21 October 2026**. For what the module does day to day, see [Assets](Assets).
+What the Asset Management module implements today and what is still planned. This page reflects the code on `main` as of **21 October 2026**. For what the module does day to day, see [Assets](Assets).
 
 Statuses describe what the code does now: **Done**, **Partial** (exists, with gaps), **Schema only** (table or enum exists, nothing uses it), or **Planned** (not built yet).
 

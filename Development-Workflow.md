@@ -2,7 +2,7 @@
 
 ## Branches
 
-Branch from `master` and open a pull request back into it.
+Branch from `main` and open a pull request back into it.
 
 | Prefix | Use |
 |---|---|
@@ -38,14 +38,14 @@ bun run validate    # all of the above
 
 | Workflow | Runs on | What it does |
 |---|---|---|
-| **CI** | PRs and pushes to `master` | Lint and typecheck, unit and integration tests, E2E, build, Docker production smoke and recovery |
+| **CI** | PRs and pushes to `main` | Lint and typecheck, unit and integration tests, E2E, build, Docker production smoke and recovery |
 | **Triage** | Issues and PRs opened, updated or closed | Labels PRs by path; adds issues and PRs to the [project board](Project-Board) and moves their Status |
 | **Windows Installer** | PRs touching installer or local-deploy paths | Builds `Aria-ERP-Setup.exe` |
-| **Release Images** | Pushes to `master`, `v*.*.*` tags | Multi-arch backend and frontend images to GHCR; on tags also the signed installer and GitHub Release (see [Releases](Releases)) |
+| **Release Images** | Pushes to `main`, `v*.*.*` tags | Multi-arch backend and frontend images to GHCR; on tags also the signed installer and GitHub Release (see [Releases](Releases)) |
 | **Production Smoke** | Deployment status, manual | Verifies the demo deployment |
 | **Landing Page** | Changes to `site/` | Deploys the GitHub Pages site |
-| **Wiki Sync** | Changes to `docs/wiki/` on `master` | Publishes this wiki |
+| **Wiki Sync** | Changes to `docs/wiki/` on `main` | Publishes this wiki |
 | **Enforce Official Docs References** | PRs | Checks the PR references official documentation |
 | **Manual Deployment Diagnostics** | Manual | Linux and Windows deployment tests, security scan, performance test |
 
-More: [contributing guide](https://github.com/Karthik-beta/Aria/blob/master/CONTRIBUTING.md), [dependency management](https://github.com/Karthik-beta/Aria/blob/master/docs/06-contributing/01-dependencies.md).
+More: [contributing guide](https://github.com/Karthik-beta/Aria/blob/main/CONTRIBUTING.md), [dependency management](https://github.com/Karthik-beta/Aria/blob/main/docs/06-contributing/01-dependencies.md).

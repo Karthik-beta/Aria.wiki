@@ -14,7 +14,7 @@ Status of each module.
 
 ## Company and Setup
 
-`apps/backend/src/apps/company` holds Company, Fiscal Year and the link between them. The admin console (`/admin`) manages companies, finance books, organizations and users; see the [admin console guide](https://github.com/Karthik-beta/Aria/blob/master/docs/06-contributing/admin-console-guide.md).
+`apps/backend/src/apps/company` holds Company, Fiscal Year and the link between them. The admin console (`/admin`) manages companies, finance books, organizations and users; see the [admin console guide](https://github.com/Karthik-beta/Aria/blob/main/docs/06-contributing/admin-console-guide.md).
 
 ## CRM and HRMS
 

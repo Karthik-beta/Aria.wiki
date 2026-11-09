@@ -9,7 +9,7 @@ There are two ways to run Aria: as a **demo** on Windows with one installer, or 
 3. Tick **Load demo data** if you want a populated company to explore.
 4. Aria opens at <http://localhost:8080>.
 
-Running the installer again offers **update** (rolls back if the new version fails to start) and **uninstall**. Under the hood it drives `aria-local.cmd` and `docker-compose.local.yml`; see [`deployment/local/README.md`](https://github.com/Karthik-beta/Aria/blob/master/deployment/local/README.md) for the command-line equivalents (`update`, `uninstall`, `reload-demo`, `reset`, `restore`).
+Running the installer again offers **update** (rolls back if the new version fails to start) and **uninstall**. Under the hood it drives `aria-local.cmd` and `docker-compose.local.yml`; see [`deployment/local/README.md`](https://github.com/Karthik-beta/Aria/blob/main/deployment/local/README.md) for the command-line equivalents (`update`, `uninstall`, `reload-demo`, `reset`, `restore`).
 
 ## From source
 
@@ -45,4 +45,4 @@ docker compose -f docker-compose.development.yml run --rm backend bun run db:mig
 curl http://localhost:3001/health/ready
 ```
 
-Full details: [Getting Started guide](https://github.com/Karthik-beta/Aria/blob/master/docs/01-getting-started/README.md) and [FAQ](https://github.com/Karthik-beta/Aria/blob/master/docs/01-getting-started/01-faq/README.md).
+Full details: [Getting Started guide](https://github.com/Karthik-beta/Aria/blob/main/docs/01-getting-started/README.md) and [FAQ](https://github.com/Karthik-beta/Aria/blob/main/docs/01-getting-started/01-faq/README.md).
